@@ -1,0 +1,40 @@
+/*para seleccionar una imagen exacta*/
+img[src="yo.jpg"]{
+    width:100%
+}
+/*seleccionar las que terminan EN*/
+img[src$="jpg"]{
+    width:100%
+}
+
+/*seleccionar las que empiezan EN*/
+img[src^='yo']{
+    width: 100%;
+}
+
+/*seleccionar solo a un elemento si esta ADENTRO de otro,
+por ejemplo, solo a los items que esten en cierta lista*/
+ul li{
+    color: #257
+}
+
+/*para seleccionar un hijo directo*/
+ul > strong{
+    color: green;
+}
+
+
+/*SE PUEDEN COMBINAR*/
+/*seleccionar HERMANO adyacente (el siguiente)*/
+h1 + p {
+    color: blueviolet;
+}
+/*supongamos que quiero darle estilo al 3ro*/
+h1 + h6 + h6 {
+    color: darkorange;
+}
+/*seleccionar HERMANO*S* generales (los siguientes*/
+h2 ~ p{
+    color: #257;
+}
+

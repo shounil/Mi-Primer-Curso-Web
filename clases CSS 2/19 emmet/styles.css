@@ -1,0 +1,22 @@
+body{
+    margin: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 2px;
+    background-color: #000;
+    color: #fff;
+}
+code{
+    font-weight: bold;
+    font-size: 20px;
+}
+li{
+    color: #0a0;
+    padding: 10px;
+    background-color: #000a00;
+    list-style:armenian;
+    transition-property: li;
+}
+li:hover{
+    background-color: #000100;
+    transition: 0.2s;
+}

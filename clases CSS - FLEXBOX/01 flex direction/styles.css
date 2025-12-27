@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+.flexbox{
+    display: flex;
+    /* horzintal */
+    /* flex-direction: row; normal(? */
+    /* flex-direction: row-reverse; reversa */
+    /* vertical */
+    /* flex-direction: column; normal(? */
+    /* flex-direction: column-reverse; reversa */
+}
+.flex-item{
+    width: 150px;
+    background-color: #911;
+    margin: 10px;
+    font-size: 40px;
+    text-align: center;
+}
+.flex-item:first-child{
+    background-color: #c00;
+}
+.flex-item:last-child{
+    background-color: #000;
+}

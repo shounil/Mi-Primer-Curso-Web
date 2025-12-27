@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    background-color: #eee;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    color: white;
+    position: relative;
+    z-index: 10;
+}/*z-index es adelante o atras uno de otro*/
+.box--blue{
+    background-color: blue;
+    left: 40px;
+    top:70px;
+    z-index: 20;
+} /*los hijos de los padres que tengan position relative van a tomar a los mismo como referencia. y los position relative se tienen a si mismos como referencia y no dejan de ocupar espacio en la pagina. es como que se va pero ocupa lo mismo */
+.box:first-child{
+    top: 150px;
+    background-color: red;
+    left: 80px;
+    z-index: 30;
+}

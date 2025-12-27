@@ -1,0 +1,51 @@
+ATAJOS VSC RE FACHEROS MAALL
+
+Edicion basica:
+Ctrl+X --> cortar linea (empty selection)
+Ctrl+C --> copiar linea (empty selection)
+Alt+up / down --> mover seleccion arriba o abajo
+Ctrl+Shift+K --> Borrar linea entera
+ctrl+enter --> insertar linea abajo
+ctrl+shift+enter --> insertar linea arriba
+ctrl+[/] --> identar linea atras o adelante
+ctrl+home/end --> ir al principio y final del documento
+ctrl+down/up --> scroll 
+ctrl+shift+[/] --> fold/unfold ocultar contenido etiqueta
+alt+z --> wrap
+zoom in --> ctrl++
+zoom out --> ctrl+-
+
+Multi-cursor y seleccion:
+alt+click --> insertar cursor
+ctrl+alt+up/down --> insertar cursor arriba y abajo
+ctrl+u --> deshacer ult inserccion del anterior comando 
+
+
+
+Buscar y reemplazar: 
+Ctrl+f --> buscar
+ctrl+h --> reemplazar
+
+EMMET
+HTML
+
+ul>li --> el ">" se usa para meterse dentro de esa etiqueta
+li*n --> el "*n" me crea n cantidad de li
+n.word --> le agrego la clase 'word' a n 
+n#word --> le agrego el id 'word' a n
+n{contenido} -->le agregamos contenido a la etiqueta n (<n>contenido</n>)
+$ --> cada repeticion vale un numero mas, un contador.
+n:asd --> le agrego el atributo 'asd' a n
+
+CSS
+w20p -> width:20px ;
+h -> height: ;
+m10-10 -> margin:10px 10px;
+p -> padding: ;
+c -> color: ;
+bg -> background: ;
+bgi -> background-image: url();
+bgc -> background-color: ;
+ff -> font-family: ;
+fs -> font-size: ;
+etc

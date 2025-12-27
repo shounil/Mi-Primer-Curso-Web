@@ -1,0 +1,28 @@
+body {
+    margin:0;
+    font-family: sans-serif;
+    height: 100vh;
+    background: url(/wallpaper.jpg) top / cover fixed #000000;
+    overflow: hidden;
+}
+.box{
+    width: 220px;
+    height: 220px;
+    background-color:#fff;
+    margin-top: 50px;
+    color: #f00;
+    position: relative;
+    left: 0;
+    border: 2px solid #000;
+    margin: auto;
+    margin-top: 50px;
+    /* otras  */
+    /* por defecto es overflow:visible */
+    /*overflow: hidden - te lo oculta a la mierda, el problema con esto es que no se llega a leer todo el texto en caso de que haya texto y a diferencia de clip, te modifica el texto porque deja espacio para poner: */
+    /* overflow: scroll; el problema aca es q se ve horrible la barrita de abajo, pero para sacarla podemos usar */
+    /* overflow-y: hidden; esto tambien se puede usar para ocultar solo un eje, en este caso solo ocultamos lo que sobresalga al eje y. */
+    /*pero para evitar este lio, usamos*/
+    overflow: auto;
+    /* por ultimo, tenemos, 
+    overflow: clip;, q este si te lo corta a la mierda sin dejar espacio. */
+}

@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    background: #ccc9;
+}
+.box{
+    width: 300px;
+    height: 400px;
+    /*background:linear-gradient(#fff0,#000);*/
+    position: relative;
+    margin: auto;
+    border-radius: 0 0 30px 30px;
+    margin-top: 30px;
+    border-top: 10px #000 solid;
+    overflow: hidden;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    border-radius: 0 0 30px 30px;
+    border-top: 7px #000 solid;
+}
+.gr{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:linear-gradient(transparent 60%, #000a);
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: #fff;
+    text-align: center;
+    letter-spacing: 3px;
+    text-transform: capitalize;
+    margin-top: 110%;
+    font-family: 'Times New Roman', Times, serif;
+}

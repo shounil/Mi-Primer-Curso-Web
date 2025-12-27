@@ -1,0 +1,18 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img{
+    width: 400px;
+    height: 200px;
+    /* object-fit: fill; por defecto, cambia la imagen para q encaje justa */
+    /* object-fit: contain; hace q la imagen entre al menos una vez*/
+    /* object-fit: cover; es como viendolo desde una ventana, la imagen s adapta */
+    /* object-position: 30px -30px; podemos usar px para mover la imagen */
+    object-fit: cover;
+    object-position: bottom;
+    /* object-fit: none; no te ajustes un choto a nada quedate ahi quieto */
+    /* object-fit: scale-down; quedate con la resolucion mas baja entre la q te digamos y la que tengas. */
+    border: 2px solid #000;
+    margin: 30px;
+}

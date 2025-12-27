@@ -1,0 +1,32 @@
+/*IS y WHERE*/
+/*en vez de 
+section .elemento1,
+section .elemento2,
+section .elemento3{
+    color:red;
+}*/
+
+/*modificando elemento 1 2 3 que esten adentro de algun section*/
+section :is(.elemento1, .elemento2, .elemento3){
+    color:white;
+} /*si queremos que NO cambie la especifidad usamos where() */
+
+/*HAS*/
+ul:has(.elemento1){
+    background-color: aquamarine;
+}
+
+ul:has(+div){
+    color:orange;
+}
+
+
+label:has(input[type='email']:valid){
+    color: green;
+}
+label:has(input[type='email']:invalid){
+    color: red;
+}
+input[type='email']{
+    color: inherit;
+}

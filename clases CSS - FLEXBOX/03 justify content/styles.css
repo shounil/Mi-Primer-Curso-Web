@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+div, body{
+    box-sizing: border-box;
+}
+.flexbox{
+    display: flex;
+    flex-flow: row wrap;
+    border: 2px solid #000;
+    margin: 20px;
+    /* justify-content: center; lo centra */
+    /* justify-content: space-between; el primero al principio, el ult al final. los del medio distribuirse para estar a la misma distancia. */
+    /* justify-content: space-around; todos a la misma distancia con colapso de margenes (o sea no siempre el mismo, pero en el medio si*/
+    /* justify-content: space-evenly; aca si que CADA UNO va a tener LA MISMA distancia */
+}
+.flex-item{
+    background-color: #800;
+    color: #fff;
+    font-size: 40px;
+    text-align: center;
+}
+.flexbox .flex-item{
+    margin: 10px;
+    width: 180px;
+}
+.flex-item:first-child{
+    background-color: #f99;
+}
+.flex-item:last-child{
+    background-color: #000;
+}
+
+.flexbox2{
+    margin: 0;
+    height: 500px;
+    border: 2px solid #000;
+    margin: 20px;
+    display: flex;
+    flex-flow: column-reverse;
+    justify-content: center;
+}
+.flexbox3{
+    display: flex;
+    border: 2px solid #000;
+    margin: 20px;
+    height: 360px;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    align-items: baseline; //*se alinea el texto sin importar la caja, el 1 esta a la misma altura q el 2*/
+    /* align-items: stretch; ALIGN ITEMS POR DEFECTO, UNA CAGADA */
+}
+.flex-item3{
+    width: 100px;
+}
+.flex-item3:first-child{
+    height: 3em; 
+}

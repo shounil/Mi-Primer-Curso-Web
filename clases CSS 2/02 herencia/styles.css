@@ -1,0 +1,14 @@
+body{
+    color: blue;
+}
+div{
+    color: brown;
+    font-family: sans-serif;
+}
+div{
+    width: 50%;
+}
+
+h1{
+    color: initial  ; /*no hereda*/
+}

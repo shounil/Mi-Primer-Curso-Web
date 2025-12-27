@@ -1,0 +1,71 @@
+/*seleccionar un estado especifico de un elemento*/
+h1{
+    color: #48e;
+    font-family: sans-serif;
+    margin: 30px;
+}
+h1:hover{ /*cuando el mouse esta por encima del elemento...*/
+    color: #000;
+    background-color: #666;
+}
+h1:active{ /*cuando damos click*/
+    color:aliceblue
+}
+
+li{
+    color: red;
+}
+li:first-child{ /*primer hijo*/
+    color: #720;
+}
+li:nth-child(3){ /*hijo (x) pero no saltea los q no son hijos*/
+    color: #0f0;
+}
+li:nth-child(4n){/*cada cuantos hijos seleccionar*/
+    color: #00f; /*4n seria cada 4*/
+}
+li:nth-of-type(3){
+    color: #fff; /*cn el child el 3 seria el span q no hijo, o sea qno selecciona*/
+}
+li:last-child{ /*ultimo hijo*/
+    color: #452;
+}
+.lista > li:not(.excluir){ /*estos elementos menos los q tengan .excluir*/
+    color: #7fd;
+}
+
+/*seleccionar solo a los vacios
+div:empty{
+    border:none;
+}
+se le va a dar el color verde al div solo si esta vacio.*/
+
+:root{ /*elemento raiz*/
+    color:#057;
+}
+
+input[type='checkbox']
+{
+    margin: 10px;
+}
+input[type='checkbox']:checked
+{
+    margin: 20px;
+}
+
+/*seleccionando enlaces visitados*/
+a:link{
+    color: red;
+}
+/*seleccionando no enlaces visitados*/
+a:visited{
+    color: #0f0;
+}
+
+/*cuando un input es in/valido*/
+input:invalid{
+    color:#720;
+}
+input:valid{
+    color: #0c0;
+}

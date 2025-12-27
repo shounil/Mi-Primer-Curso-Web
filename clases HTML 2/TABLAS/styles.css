@@ -1,0 +1,27 @@
+body{
+    background-color: #eee;
+    color: #313131;
+}
+td, th{
+    border: 1px solid #000;
+    padding: 6px;
+    border-radius: 5px;
+    box-shadow: 0 0 40px #000;
+}
+
+table{
+    width: 100%;
+    margin: auto;
+    border-spacing: 12px;
+}
+thead{
+    background-color: #313131;
+    color: #eee;
+}
+tbody{
+    background-color: #515151;
+    color: #eee;
+}
+td{
+    color: #ccc;
+}

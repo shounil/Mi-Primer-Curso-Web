@@ -1,0 +1,25 @@
+body{
+    background-color: #666;
+}
+.contenedor{
+    margin: 30px 50px;
+    border: 2px solid #000;
+    background-color: #fff;
+    position: relative; /*los hijos que tengan position absolute van a tomar como referencia este punto en vez de la misma etiqueta html.*/
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: #ca6;
+    color: #fff;
+}
+.box--blue{
+    background-color: #36a;
+    position: absolute; /*toma de referencia a cualquiera de sus etiquetas ascendientes que tengan el position:relative, si no, toma a <html>*/
+    /*esta es una forma de centrar no recomendada*/
+    top:0;bottom: 0;right: 0;left: 0;
+    margin: auto;
+}
+.box--red{
+    background-color: #a40;
+} 

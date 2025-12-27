@@ -1,0 +1,23 @@
+body{
+    margin: 0;
+    background: url(/wallpaper.jpg) top / cover fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.box{
+    background-color: #fff;
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    margin-top: 75px;
+    border: 1px solid #0006;
+    /* white-space: normal; predefinido */
+    /* white-space: nowrap; sin saltos de linea */
+    /* white-space: pre; IGUAL que en el codigo (los saltos) */
+    /* white-space: pre-wrap; lo mismo pero con saltos autos */
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+h1{
+    text-wrap: balance;
+}

@@ -1,0 +1,11 @@
+.box{
+    padding: 20px;
+    background: #aaa4
+    ;margin: 20px;
+    margin-left: 50px;
+    font-family: sans-serif;
+    text-align: center;
+    color: #036;
+    border-left: 20px solid #036 ;
+    font-weight: lighter;
+}

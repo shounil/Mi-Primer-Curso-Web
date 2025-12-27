@@ -1,0 +1,27 @@
+p{
+    color:red;
+    font-family: 'thiago';
+    font-size: 20px;
+    font-weight: 100;
+    font-style: italic;
+    text-align: left;
+    text-decoration: none;
+    line-height: 2;
+    letter-spacing: 1px;
+    text-transform: lowercase;
+}
+h1{
+    text-align: center;
+    line-height: 3;
+    letter-spacing: 20px;
+}
+button{
+    letter-spacing: 2px;
+}
+span{
+    color: brown;
+    text-decoration: blink;
+}
+a{
+    text-decoration: none;
+}

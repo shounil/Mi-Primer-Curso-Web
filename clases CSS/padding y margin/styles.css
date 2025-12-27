@@ -1,0 +1,13 @@
+body{
+    margin: 0;
+}
+.box{
+    background: #666;
+    height: 150px;
+    width: 150px;
+    margin: 30px;
+}
+input{
+    margin: 20px;
+    padding: 30px;
+}
